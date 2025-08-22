@@ -1,1 +1,3 @@
-# aidl
+# A Solver-Aided Hierarchical Language for LLM-Driven CAD Design
+
+Code coming soon...
